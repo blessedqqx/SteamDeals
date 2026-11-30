@@ -3842,7 +3842,7 @@
 "racing",
 "strategy"
 ],
-"o": "1,000,000 .. 2,000,000"
+"o": "2,000,000 .. 5,000,000"
 },
 {
 "id": 288160,
@@ -9386,8 +9386,13 @@
 {
 "id": 3629430,
 "name": "DREADMOOR",
-"tags": [],
-"nt": 1
+"tags": [
+"horror",
+"openworld",
+"story"
+],
+"nt": 1,
+"o": "100,000 .. 200,000"
 },
 {
 "id": 1811260,
@@ -9880,7 +9885,8 @@
 "tags": [
 "indie",
 "strategy"
-]
+],
+"o": "200,000 .. 500,000"
 },
 {
 "id": 4080220,
@@ -9908,5 +9914,105 @@
 "id": 1624417,
 "name": "Warhammer 40,000: Dawn of War IV Commander Edition",
 "tags": []
+},
+{
+"id": 1832640,
+"name": "Mirror 2: Project X",
+"tags": [
+"indie",
+"shooter",
+"story"
+],
+"o": "2,000,000 .. 5,000,000"
+},
+{
+"id": 1361210,
+"name": "Warhammer 40,000: Darktide",
+"tags": [
+"coop",
+"horror",
+"shooter"
+],
+"o": "2,000,000 .. 5,000,000"
+},
+{
+"id": 1142710,
+"name": "Total War: WARHAMMER III",
+"tags": [
+"coop",
+"story",
+"strategy"
+],
+"o": "2,000,000 .. 5,000,000"
+},
+{
+"id": 1151340,
+"name": "Fallout 76",
+"tags": [
+"coop",
+"horror",
+"openworld",
+"shooter",
+"story"
+],
+"o": "2,000,000 .. 5,000,000"
+},
+{
+"id": 1371980,
+"name": "No Rest for the Wicked",
+"tags": [
+"coop",
+"openworld"
+],
+"o": "2,000,000 .. 5,000,000"
+},
+{
+"id": 1260320,
+"name": "Party Animals",
+"tags": [
+"coop",
+"indie"
+],
+"o": "2,000,000 .. 5,000,000"
+},
+{
+"id": 1845910,
+"name": "Dragon Age: The Veilguard",
+"tags": [
+"story",
+"strategy"
+],
+"o": "2,000,000 .. 5,000,000"
+},
+{
+"id": 1180380,
+"name": "Stay Out",
+"tags": [
+"coop",
+"horror",
+"indie",
+"openworld",
+"shooter"
+],
+"o": "2,000,000 .. 5,000,000",
+"f": 1
+},
+{
+"id": 17410,
+"name": "Mirror's Edge",
+"tags": [
+"shooter"
+],
+"o": "2,000,000 .. 5,000,000"
+},
+{
+"id": 1254120,
+"name": "Bless Unleashed",
+"tags": [
+"coop",
+"openworld"
+],
+"o": "2,000,000 .. 5,000,000",
+"f": 1
 }
 ]
