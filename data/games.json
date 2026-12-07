@@ -9505,7 +9505,7 @@
 "shooter",
 "story"
 ],
-"o": "500,000 .. 1,000,000"
+"o": "1,000,000 .. 2,000,000"
 },
 {
 "id": 9200,
@@ -10047,6 +10047,16 @@
 {
 "id": 5354180,
 "name": "Ready or Not: The Fifth Gate",
+"tags": []
+},
+{
+"id": 5026150,
+"name": "Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",
+"tags": []
+},
+{
+"id": 5026140,
+"name": "Warhammer 40,000: Darktide - Sisters Novitiate Class",
 "tags": []
 }
 ]
