@@ -9254,6 +9254,7 @@
 "id": 4115450,
 "name": "Phantom Blade Zero",
 "tags": [
+"openworld",
 "story"
 ],
 "nt": 1,
@@ -10113,5 +10114,95 @@
 "id": 1417,
 "name": "BioShock: Legacy Collection",
 "tags": []
+},
+{
+"id": 1017180,
+"name": "The Long Drive",
+"tags": [
+"horror",
+"indie",
+"openworld",
+"racing",
+"shooter"
+],
+"o": "1,000,000 .. 2,000,000"
+},
+{
+"id": 1040200,
+"name": "Crime Scene Cleaner",
+"tags": [
+"indie"
+],
+"o": "1,000,000 .. 2,000,000"
+},
+{
+"id": 1030830,
+"name": "Mafia II: Definitive Edition",
+"tags": [
+"openworld",
+"shooter",
+"story"
+],
+"o": "2,000,000 .. 5,000,000"
+},
+{
+"id": 1029690,
+"name": "Sniper Elite 5",
+"tags": [
+"coop",
+"openworld",
+"shooter"
+],
+"o": "2,000,000 .. 5,000,000"
+},
+{
+"id": 104900,
+"name": "ORION: Prelude",
+"tags": [
+"coop",
+"indie",
+"openworld",
+"shooter",
+"strategy"
+],
+"o": "1,000,000 .. 2,000,000"
+},
+{
+"id": 10150,
+"name": "Prototype",
+"tags": [
+"horror",
+"openworld",
+"story"
+],
+"o": "1,000,000 .. 2,000,000"
+},
+{
+"id": 1061090,
+"name": "Jump King",
+"tags": [
+"horror",
+"indie",
+"strategy"
+],
+"o": "500,000 .. 1,000,000"
+},
+{
+"id": 1043810,
+"name": "Tactical Breach Wizards",
+"tags": [
+"indie",
+"story",
+"strategy"
+],
+"o": "500,000 .. 1,000,000"
+},
+{
+"id": 1149460,
+"name": "ICARUS",
+"tags": [
+"coop",
+"openworld"
+]
 }
 ]
