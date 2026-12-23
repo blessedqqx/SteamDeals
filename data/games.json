@@ -2159,7 +2159,7 @@
 "shooter",
 "story"
 ],
-"o": "2,000,000 .. 5,000,000"
+"o": "1,000,000 .. 2,000,000"
 },
 {
 "id": 10180,
@@ -10228,5 +10228,84 @@
 "tags": [
 "racing"
 ]
+},
+{
+"id": 1172710,
+"name": "Dune: Awakening",
+"tags": [
+"coop",
+"openworld",
+"story"
+],
+"o": "2,000,000 .. 5,000,000"
+},
+{
+"id": 1285190,
+"name": "Borderlands 4",
+"tags": [
+"coop",
+"openworld",
+"shooter"
+],
+"o": "5,000,000 .. 10,000,000"
+},
+{
+"id": 1184370,
+"name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+"tags": [
+"openworld",
+"story",
+"strategy"
+],
+"o": "2,000,000 .. 5,000,000"
+},
+{
+"id": 1276390,
+"name": "Bloons TD Battles 2",
+"tags": [
+"indie",
+"strategy"
+],
+"o": "2,000,000 .. 5,000,000",
+"f": 1
+},
+{
+"id": 110800,
+"name": "L.A. Noire",
+"tags": [
+"openworld",
+"shooter",
+"story",
+"strategy"
+],
+"o": "2,000,000 .. 5,000,000"
+},
+{
+"id": 1282270,
+"name": "Strinova",
+"tags": [
+"coop",
+"shooter"
+],
+"o": "2,000,000 .. 5,000,000",
+"f": 1
+},
+{
+"id": 1476970,
+"name": "IdleOn - The Incremental MMO",
+"tags": [
+"indie"
+],
+"o": "2,000,000 .. 5,000,000",
+"f": 1
+},
+{
+"id": 1549250,
+"name": "UNDECEMBER: The Farside",
+"tags": [
+"coop"
+],
+"o": "2,000,000 .. 5,000,000",
+"f": 1
 }
 ]
